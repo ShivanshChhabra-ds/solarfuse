@@ -1,0 +1,16 @@
+[project]
+name = "solarfuse"
+version = "0.2.0"
+description = "The v3_trf_tcn solar irradiance forecaster's forward pass as one Triton kernel"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "triton>=3.1"]
+
+[project.optional-dependencies]
+bench = ["pandas", "matplotlib", "tabulate"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["solarfuse"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
